@@ -1,0 +1,39 @@
+AI Basic virtual environments building tutorials
+ This tutorial is built on author's own experience combined with AI building (forked from aimuch/iAI )
+Github URL: https://github.com/cloudybai/iAI/blob/master/src/ai_base_env.md#%E5%AE%89%E8%A3%85cuda
+*This is especially created for students with no advanced Linux programming experience before*
+
+####Author's device configurations:
+         Device: New Alienware M17 2070 with Max-Q design
+        Software: Linux Ubuntu 16.04
+Highly Recommend to download file as .run as it normally makes no bugs as .deb
+STEPS:
+Download from: https://developer.nvidia.com/cuda-10.1-download-archive-base?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1604&target_type=runfilelocal (CUDA Toolkit 10.1)
+(Check the version carefully before downloading as different alogrithms requires different CUDA versions)
+run: 
+chmod 777 cuda_10.1.105_418.39_linux.run
+sudo sh ./cuda_10.1.105_418.39_linux.run
+wait for one minute 
+Edit the configurations file
+STEPs:
+vim ~/.bashrc
+enter a new terminal
+press "e"
+press 'i'
+paste the codes:
+# CUDA
+export PATH=/usr/local/cuda/bin:$PATH  #/usr/local/cuda是/usr/local/cuda-10.1的软连接
+export LD_LIBRARY_PATH=/usr/local/cuda/lib64:$LD_LIBRARY_PATH
+then save the file.
+#How to save the file:
+1.press 'Esc'
+2.press 'shift' + ';' (:)
+3.write: wq!
+4.press "Enter"
+
+path looking:
+cd ~ (direct to home
+cd .. (previous stage
+cd../.. (the stage before previous stage
+cd downloads/bin.... (specify stage you are looking for
+ls (list all the files in the stage
