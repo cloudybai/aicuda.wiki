@@ -1,11 +1,13 @@
 AI Basic virtual environments building tutorials
- This tutorial is built on author's own experience combined with AI building (forked from aimuch/iAI )
+ This tutorial is built on the author's own experience combined with AI building (forked from aimuch/iAI )
 Github URL: https://github.com/cloudybai/iAI/blob/master/src/ai_base_env.md#%E5%AE%89%E8%A3%85cuda
-*This is especially created for students with no advanced Linux programming experience before*
+*This is specially created for students with no advanced Linux programming experience before*
+***
+
 
 ####Author's device configurations:
-         Device: New Alienware M17 2070 with Max-Q design
-        Software: Linux Ubuntu 16.04
+         * Device: New Alienware M17 2070 with Max-Q design
+*         Software: Linux Ubuntu 16.04
 Highly Recommend to download file as .run as it normally makes no bugs as .deb
 STEPS:
 Download from: https://developer.nvidia.com/cuda-10.1-download-archive-base?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1604&target_type=runfilelocal (CUDA Toolkit 10.1)
